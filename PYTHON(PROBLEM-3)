@@ -1,0 +1,92 @@
+#1. Basic Function Syntax
+
+def greet():
+    print("Hello ","Good Morning!")
+
+greet()
+
+#2. Function with Multiple Parameters
+
+def add(a,b):
+    return a+b
+
+a=int(input("Enter the 1st Number: "))
+b=int(input("Enter the 2nd Number: "))
+
+c=add(a,b)
+print("the sum of the :",c)
+
+
+#3. Polymorphism in Functions
+
+def add(a,b):
+    return a+b
+
+print(add(2,3))
+print(add("rohit","prajapati"))
+
+#4. Function Returning Multiple Values
+
+def calculate(a,b):
+    return a+b, a-b
+
+a=int(input("Enter the 1st Number: "))
+b=int(input("Enter the 2nd Number: "))
+
+sum=calculate(a,b)
+diff=calculate(a,b)
+
+print(sum,diff)
+
+
+#5. Default Parameter Value
+def greet(name="rohit"):
+    print("hello",name)
+
+
+greet()
+greet("rahul")
+
+#6. Lambda Function
+
+square=lambda x: x*x
+
+num=int(input("enter the Number: "))
+
+print(square(num))
+
+
+#7. Function with *args
+
+def add(*number):
+    sum=0
+    for i in number:
+        sum=sum+i
+    return sum
+print(add(10,20,30))
+
+#Function with **kwargs
+def student(**details):
+    for key, value in details.items():
+        print(key, ":", value)
+
+student(name="Rohit", age=20, course="BTech")
+
+
+#9. Generator Function with yield
+def number():
+    for i in range(1,6):
+        yield i
+    
+for i in number():
+    print(i)
+
+def fact(n):
+    if(n==1 or n==0):
+        return 1
+    return n*fact(n-1)
+
+
+n=int(input("Enter the Number: "))
+print(fact(n))
+
